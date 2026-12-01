@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="/assets/css/tokens.css">
 <link rel="stylesheet" href="/assets/css/base.css">
 <link rel="stylesheet" href="/assets/css/pages.css">
-<script>document.documentElement.classList.add('js-reveal')</script>
+<script>(function(){var d=document.documentElement;d.classList.add('js-reveal');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro')})()</script>
 </head>
 <body data-page="about">
 <!-- partial:nav -->
@@ -44,6 +44,7 @@
   <div class="menu-contact">
     <span>Customer care</span>
     <a href="tel:+919621042104">+91 96210 42104</a>
+    <span>10:00 AM – 6:30 PM · for orders, questions and complaints</span>
   </div>
 </div>
 <!-- /partial:nav -->
@@ -63,7 +64,6 @@
       <div class="reveal">
         <h2 id="house-title">One house, three names.</h2>
         <p>The same house is behind Oont Chap, the camel mark, and Oont Chap Three Mango. Spice Mama brings our chilli powders, spice powders and masalas together under one name: the flavours of home.</p>
-        <p class="ph-note"><b>Placeholder:</b> the family and founding story (who started the business in 1978, how the camel mark began) needs to come from the brand. Nothing here has been invented.</p>
       </div>
       <div class="pack-row reveal" aria-hidden="true">
         <img src="/assets/images/packs/oont-chap-chilli-powder-sm.webp" width="400" height="558" alt="" loading="lazy" decoding="async">
@@ -75,6 +75,71 @@
       <div class="house reveal"><h3>Spice Mama</h3><p>Chilli powders, spice powders, masalas and more.</p></div>
       <div class="house reveal"><h3>Oont Chap</h3><p>The camel mark. Chilli powder made from handpicked Guntur chillies.</p></div>
       <div class="house reveal"><h3>Oont Chap Three Mango</h3><p>Chilli powder made for pickles and for daily cooking.</p></div>
+    </div>
+  </section>
+
+  <section class="band family" aria-labelledby="family-title">
+    <div class="family-inner">
+      <header class="family-head reveal">
+        <p class="eyebrow">From the family album</p>
+        <h2 id="family-title">The family behind Spice Mama.</h2>
+        <p>Photographs from our family album: the grandparents, the Solanki brothers and the people who have kept the house running since 1978.</p>
+      </header>
+      <div class="album">
+      <div class="print-wrap reveal"><figure class="print" style="--tilt:-1.6deg">
+        <img src="/assets/images/family/grandparents.webp" width="900" height="616" alt="Family photograph: grandparents" loading="lazy" decoding="async">
+        <figcaption>Grandparents</figcaption>
+      </figure></div>
+      <div class="print-wrap reveal"><figure class="print" style="--tilt:1.2deg">
+        <img src="/assets/images/family/family-1.webp" width="618" height="900" alt="Family photograph: the family together" loading="lazy" decoding="async">
+        <figcaption>The family together</figcaption>
+      </figure></div>
+      <div class="print-wrap reveal"><figure class="print" style="--tilt:-0.8deg">
+        <img src="/assets/images/family/solanki-3.webp" width="900" height="722" alt="Family photograph: the solanki brothers" loading="lazy" decoding="async">
+        <figcaption>The Solanki brothers</figcaption>
+      </figure></div>
+      <div class="print-wrap reveal"><figure class="print" style="--tilt:1.5deg">
+        <img src="/assets/images/family/babai-pinni.webp" width="900" height="620" alt="Family photograph: babai and pinni" loading="lazy" decoding="async">
+        <figcaption>Babai and Pinni</figcaption>
+      </figure></div>
+      <div class="print-wrap reveal"><figure class="print" style="--tilt:-1.2deg">
+        <img src="/assets/images/family/solanki-2.webp" width="633" height="900" alt="Family photograph: the solanki brothers, at home" loading="lazy" decoding="async">
+        <figcaption>The Solanki brothers, at home</figcaption>
+      </figure></div>
+      <div class="print-wrap reveal"><figure class="print" style="--tilt:0.9deg">
+        <img src="/assets/images/family/family-2.webp" width="900" height="622" alt="Family photograph: a family day out" loading="lazy" decoding="async">
+        <figcaption>A family day out</figcaption>
+      </figure></div>
+      <div class="print-wrap reveal"><figure class="print" style="--tilt:-1.4deg">
+        <img src="/assets/images/family/solanki-1.webp" width="900" height="583" alt="Family photograph: the solanki brothers" loading="lazy" decoding="async">
+        <figcaption>The Solanki brothers</figcaption>
+      </figure></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band ivory history" aria-labelledby="history-title">
+    <div class="history-head reveal">
+      <h2 id="history-title">A short history of chilli.</h2>
+      <p>How a pod from the Americas became the heart of Andhra cooking, and how it became the powder in our packs.</p>
+    </div>
+    <ol class="timeline">
+      <li class="reveal"><span class="when">6,000+ years ago</span><h3>Born in the Americas</h3><p>Chillies were first grown in Central and South America, where people have cooked with them for thousands of years.</p></li>
+      <li class="reveal"><span class="when">1493</span><h3>Across the ocean</h3><p>After Columbus’s voyages, chillies travelled from the Americas to Spain and Portugal, and from there around the world.</p></li>
+      <li class="reveal"><span class="when">1500s</span><h3>Arrival in India</h3><p>Portuguese traders brought chillies to India’s west coast through Goa. Within a few generations they had become part of everyday Indian cooking.</p></li>
+      <li class="reveal"><span class="when">Ground to powder</span><h3>From pod to powder</h3><p>Sun-drying and grinding red chillies into powder keeps their colour, heat and flavour through the year. It was once done by hand with a stone pestle, as on our packs.</p></li>
+      <li class="reveal"><span class="when">Today</span><h3>India and Guntur</h3><p>India grows more chillies than any other country, and the chilli market in Guntur is one of the biggest in Asia.</p></li>
+    </ol>
+    <p class="ph-note reveal"><b>Draft:</b> general history, written for the site. Please have the brand read it before the site goes live.</p>
+  </section>
+
+  <section class="band" aria-labelledby="table-title">
+    <h2 id="table-title" class="reveal">Around the family table.</h2>
+    <p class="reveal" style="color:var(--ink-soft)">The Spice Mama family, at home with the food we grew up on.</p>
+    <div class="table-art reveal">
+      <img src="/assets/images/art/pappad.webp" width="900" height="511" alt="Illustration: the Spice Mama family sharing pappad and curry at the table" loading="lazy" decoding="async">
+      <img src="/assets/images/art/vermicelli.webp" width="900" height="768" alt="Illustration: the Spice Mama family eating vermicelli together" loading="lazy" decoding="async">
+      <img src="/assets/images/art/gulab-jamun.webp" width="664" height="900" alt="Illustration: father and children enjoying gulab jamun" loading="lazy" decoding="async">
     </div>
   </section>
 
@@ -127,14 +192,12 @@
     <div>
       <h2>Spice Mama</h2>
       <ul><li><a href="/about.html">Our story</a></li><li><a href="/#kitchen">Recipes</a></li><li><a href="/#promise">Our promise</a></li><li><a href="/contact.html#stockists">Trade enquiry</a></li><li><a href="/contact.html">Contact</a></li></ul>
-      <h2 style="margin-top:22px">Follow</h2>
-      <p class="ph" style="font-size:.86rem">Social links not supplied</p>
     </div>
     <div>
       <h2>Contact</h2>
       <address>Andhra Standard Products<br>G.T. Road, Opp. Market Yard<br>Guntur – 522004, Andhra Pradesh, India</address>
       <ul style="margin-top:12px">
-        <li><a href="tel:+919621042104">+91 96210 42104</a></li>
+        <li><a href="tel:+919621042104">+91 96210 42104</a><br><span class="small">Customer care, 10:00 AM – 6:30 PM</span></li>
         <li><a href="mailto:andhrastandardproducts@gmail.com">andhrastandardproducts@gmail.com</a></li>
       </ul>
     </div>
@@ -142,7 +205,6 @@
   <div class="legal">
     <span>© <span data-year>2026</span> Andhra Standard Products. Made in India.</span>
     <span>FSSAI Lic. No. 10115030000441</span>
-    <span class="ph">Privacy policy and terms: to be supplied</span>
   </div>
 </footer>
 <!-- /partial:footer -->
